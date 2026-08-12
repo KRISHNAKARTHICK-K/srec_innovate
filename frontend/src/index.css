@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-900 text-slate-100;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  code, .font-mono {
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  }
+}
+
+/* ---------- Glow Effects ---------- */
+.glow-text {
+  text-shadow: 0 0 10px rgba(74, 222, 128, 0.5), 0 0 30px rgba(74, 222, 128, 0.15);
+}
+
+.glow-box-green {
+  box-shadow: 0 0 15px rgba(74, 222, 128, 0.2);
+}
+
+.glow-box-red {
+  box-shadow: 0 0 15px rgba(248, 113, 113, 0.2);
+}
+
+.glow-box-blue {
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.2);
+}
+
+/* ---------- Scanning animation for camera feed ---------- */
+@keyframes scan {
+  0%   { top: 0; }
+  50%  { top: 100%; }
+  100% { top: 0; }
+}
+
+/* ---------- Custom scrollbar ---------- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.4);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.7);
+}
+
+/* ---------- System Status Indicator Dots ---------- */
+.status-dot-connected {
+  @apply w-2 h-2 rounded-full bg-green-500;
+  box-shadow: 0 0 6px rgba(34, 197, 94, 0.8);
+}
+
+.status-dot-disconnected {
+  @apply w-2 h-2 rounded-full bg-red-500;
+  box-shadow: 0 0 6px rgba(239, 68, 68, 0.8);
+}
+
+/* ---------- Glass panel effect ---------- */
+.glass-panel {
+  @apply bg-slate-800/60 backdrop-blur-md border border-slate-700/50;
+}

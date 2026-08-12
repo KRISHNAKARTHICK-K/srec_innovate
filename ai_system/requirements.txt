@@ -1,0 +1,15 @@
+# Core DL + detection
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# OCR (Ensemble Engine)
+easyocr>=1.7.0
+pytesseract>=0.3.10
+
+# Vision utilities — use full opencv-python (NOT headless) for cv2.imshow GUI
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# (Optional) Tesseract wrapper — install Tesseract binary separately if used
+# pytesseract>=0.3.10
